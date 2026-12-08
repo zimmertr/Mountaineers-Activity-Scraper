@@ -1,5 +1,7 @@
 # Mountaineers Activity Scraper
 
+<img src="docs/images/icon.svg" alt="" width="96">
+
 > ⚠️ **Please use this responsibly and DO NOT abuse their servers with aggressive scraping!** ⚠️
 
 ## Summary

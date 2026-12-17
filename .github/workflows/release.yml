@@ -26,7 +26,7 @@ permissions: {}
 jobs:
   release:
     name: Release
-    uses: zimmertr/yggdrasil/.github/workflows/release.yml@c9b81213e12659f7479cc3770a2ac52dce689c39 # v3.2.8
+    uses: zimmertr/yggdrasil/.github/workflows/release.yml@3eef768733bfbf24cab7f40642c728e7e99a7bfc # v3.2.9
     # GitHub refuses to start the run unless the caller grants what the module's
     # tag job asks for, even on a dry run, which never uses it.
     permissions:

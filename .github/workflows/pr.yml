@@ -23,7 +23,7 @@ permissions: {}
 jobs:
   docker-build:
     name: Docker Build
-    uses: zimmertr/yggdrasil/.github/workflows/docker-build.yml@c9b81213e12659f7479cc3770a2ac52dce689c39 # v3.2.8
+    uses: zimmertr/yggdrasil/.github/workflows/docker-build.yml@3eef768733bfbf24cab7f40642c728e7e99a7bfc # v3.2.9
     permissions:
       contents: read # the module checks out the repo
       pull-requests: write # the sticky scan comment
@@ -36,6 +36,6 @@ jobs:
   # vulnerability fails.
   dependency-review:
     name: Dependency Review
-    uses: zimmertr/yggdrasil/.github/workflows/dependency-review.yml@c9b81213e12659f7479cc3770a2ac52dce689c39 # v3.2.8
+    uses: zimmertr/yggdrasil/.github/workflows/dependency-review.yml@3eef768733bfbf24cab7f40642c728e7e99a7bfc # v3.2.9
     permissions:
       contents: read

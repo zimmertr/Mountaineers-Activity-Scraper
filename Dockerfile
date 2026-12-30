@@ -1,4 +1,4 @@
-FROM mirror.gcr.io/library/python:3.15-slim@sha256:edf7a1601bb0a16398470e692a3461bd80d83507b1ca2b7a2715382d867478b4
+FROM mirror.gcr.io/library/python:3.15-slim@sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a
 
 # The base image lags Debian's security fixes, and the image scan refuses a
 # fixable High. APP_COMMIT, which the release sets, changes on every build, and
